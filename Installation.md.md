@@ -39,12 +39,12 @@ If you are on Windows, please set up the environment path correctly for `Java`.
 ## Troubleshooting Installation
 **General**
 
-Here are some general troubleshooting tips for oppia-android. The platform specific are Linux, Windows and Mac OS.
+Here are some general troubleshooting tips for gdsc-nie-android. The platform specific are Linux, Windows and Mac OS.
 1. No matching toolchains (sdk_toolchain_type)
     ```
-    ERROR: While resolving toolchains for target //:oppia: no matching toolchains found for types         
+    ERROR: While resolving toolchains for target //:gdsc-nie-android: no matching toolchains found for types         
     @bazel_tools//tools/android:sdk_toolchain_type
-    ERROR: Analysis of target '//:oppia' failed; build aborted: no matching toolchains found for types 
+    ERROR: Analysis of target '//:gdsc-nie-android' failed; build aborted: no matching toolchains found for types 
     @bazel_tools//tools/android:sdk_toolchain_type
     INFO: Elapsed time: 12.805s
     INFO: 0 processes.
@@ -61,7 +61,7 @@ If the error you get is not in the troubleshooting page, create an issue providi
 
 **Working on your first Pull Request?** You can learn how from this free series: [How to Contribute to an Open Source Project on GitHub](https://egghead.io/series/how-to-contribute-to-an-open-source-project-on-github).
 
-*If your change isn't trivial, please [talk to us](https://gitter.im/oppia/oppia-android) before you start working on it -- this helps avoid duplication of effort, and allows us to offer advice and suggestions. For larger changes, it may be better to first create a short doc outlining a suggested implementation plan, and send it to the Android dev team for feedback.*
+*If your change isn't trivial, please [talk to us](https://gitter.im/DSCNIE/GDSC-NIE-Android) before you start working on it -- this helps avoid duplication of effort, and allows us to offer advice and suggestions. For larger changes, it may be better to first create a short doc outlining a suggested implementation plan, and send it to the Android dev team for feedback.*
 
 The following instructions describe how to make a one-off code change using a feature branch. (In case you're interested, we mainly use the [Gitflow workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow).) Please follow them carefully, otherwise your code review may be delayed.
 
@@ -78,9 +78,9 @@ The following instructions describe how to make a one-off code change using a fe
 3. **Make commit(s) to your feature branch.** Each commit should be self-contained and have a descriptive commit message that helps other developers understand why the changes were made. However, **do not write "Fix #ISSUE_NUMBER"** (e.g. Fix #99999) in your commit messages, as this will cause Github to close the original issue automatically. You can rename your commit messages using `git commit --amend`.
 
     * Before making the commit, do some sanity-checks:
-       * Start up a local instance of Oppia and do some manual testing in order to check that you haven't broken anything!
-       * Ensure that your code follows the [style rules](https://github.com/oppia/oppia-android/wiki/Coding-style-guide) and that it is well-tested.
-       * Ensure that the code has no [lint errors](https://github.com/oppia/oppia-android/wiki/Ktlint-Guide) and passes all automated tests (which will automatically run when you create your pull request).
+       * Start up a local instance of GDSC-NIE-Android and do some manual testing in order to check that you haven't broken anything!
+       * Ensure that your code follows the [style rules] and that it is well-tested.
+       * Ensure that the code has no [lint errors] and passes all automated tests (which will automatically run when you create your pull request).
       * Use a tool like `git diff` or `meld` to check that the changes you've made are exactly what you want them to be, and that you haven't left in anything spurious. Make sure to do this _before_ you push.
 
     * To actually make the commit and push it to your GitHub fork, run:
@@ -109,7 +109,7 @@ The following instructions describe how to make a one-off code change using a fe
           * **Always make commits locally, and then push to GitHub.** Don't make changes using the online GitHub editor -- this bypasses lint/presubmit checks, and will cause the code on GitHub to diverge from the code on your machine.
           * **Never force-push changes to GitHub, especially after reviews have started.** This will delay your review, because it overwrites history on GitHub and makes the incremental changes harder to review.
        * In addition, reply to each comment via the Files Changed tab, choosing the "Start a review" option for the first comment. Each reply should be either "Done" or a response explaining why the corresponding suggestion wasn't implemented. When you've responded to all comments, submit the review to add all your messages to the main thread. All comments must be responded to and resolved before LGTM can be given.
-    * Resolve any merge conflicts that arise. To resolve conflicts between 'new-branch-name' (in your fork) and 'develop' (in the oppia repository), run:
+    * Resolve any merge conflicts that arise. To resolve conflicts between 'new-branch-name' (in your fork) and 'develop' (in the repository), run:
 
       ```
         git checkout new-branch-name
@@ -133,7 +133,7 @@ The following instructions describe how to make a one-off code change using a fe
        git push origin --delete new-branch-name
      ```
 
-7. **Celebrate.** Congratulations, you have contributed to the Oppia Android project!
+7. **Celebrate.** Congratulations, you have contributed to the Android project!
 
 ### Notes
 
@@ -166,26 +166,3 @@ The following instructions describe how to make a one-off code change using a fe
 **Starter projects for new contributors**
 
 Welcome! Please make sure to follow the onboarding instructions above if you haven’t already. After that, we’d strongly recommend tackling some part of one of the following starter issues.
-
-**UI**
-
- - [RTL Exempted files](https://github.com/oppia/oppia-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+RTL+Exempted+file)
- - [Merge different versions of a xml into a single xml file](https://github.com/oppia/oppia-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+single+xml+file)
-
-**Bazel**
-
- - [Create bazel subpackage](https://github.com/oppia/oppia-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22Bazel+Stage+2%22+label%3A%22good+first+issue%22)
-
-**Accessibility**
-
- - [Accessibility support](https://github.com/oppia/oppia-android/issues?q=is%3Aissue+is%3Aopen+a11y)
-
-**Testing**
-
- - [Add missing tests](https://github.com/oppia/oppia-android/issues?q=is%3Aopen+is%3Aissue+label%3A%22good+first+issue%22+tests)
-
-## Communication channels
-
-### Mailing lists
-
-We have a developer chat room [here](https://gitter.im/oppia/oppia-android). Feel free to drop in and say hi!
